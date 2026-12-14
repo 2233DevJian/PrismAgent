@@ -1,0 +1,4 @@
+assets/runtime/base/** -text
+assets/runtime/manifest.txt text eol=lf
+assets/runtime/licenses/** -text
+jniLibs/** binary

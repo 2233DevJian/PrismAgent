@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 360" width="1320" height="360" role="img" aria-labelledby="title">
+  <title id="title">Prism · Android AI Agent</title>
+  <defs>
+    <radialGradient id="dark" cx=".68" cy=".49" r=".74"><stop stop-color="#173436"/><stop offset=".53" stop-color="#0c1b22"/><stop offset="1" stop-color="#080e16"/></radialGradient>
+    <linearGradient id="silver" x1=".1" x2=".9" y1=".15" y2=".78"><stop stop-color="#689baf"/><stop offset=".49" stop-color="#e5faff"/><stop offset=".63" stop-color="#8faeb8"/><stop offset="1" stop-color="#365b68"/></linearGradient>
+    <linearGradient id="side" x2=".22" y2="1"><stop stop-color="#f8ffff"/><stop offset=".43" stop-color="#76a2b5"/><stop offset="1" stop-color="#123039"/></linearGradient>
+    <linearGradient id="beam"><stop stop-color="#9eb6ff" stop-opacity="0"/><stop offset="1" stop-color="white"/></linearGradient>
+    <linearGradient id="floor" x2="1" y2=".18"><stop stop-color="#243d53"/><stop offset=".38" stop-color="#82a7b4"/><stop offset=".66" stop-color="#daebef"/><stop offset="1" stop-color="#293949"/></linearGradient>
+    <radialGradient id="pearl"><stop stop-color="#fff"/><stop offset=".24" stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#c4faff" stop-opacity="0"/></radialGradient>
+    <filter id="halo" x="-.6" y="-3" width="2.2" height="7"><feGaussianBlur stdDeviation="27"/></filter>
+    <filter id="bloom" x="-.3" y="-1" width="1.6" height="3"><feGaussianBlur stdDeviation="9"/></filter>
+    <g id="rays">
+      <path d="M928 148 L1450 -83 V-33 L931 154Z" fill="#fe556b"/>
+      <path d="M930 152 L1450 -43 V7 L933 158Z" fill="#ff7750"/>
+      <path d="M932 156 L1450 -3 V47 L935 162Z" fill="#ffbe63"/>
+      <path d="M934 160 L1450 37 V87 L937 166Z" fill="#ffde73"/>
+      <path d="M936 164 L1450 77 V127 L939 170Z" fill="#afee77"/>
+      <path d="M938 168 L1450 117 V167 L941 174Z" fill="#41e5b4"/>
+      <path d="M940 172 L1450 157 V207 L943 178Z" fill="#55d9ff"/>
+      <path d="M942 176 L1450 197 V247 L945 182Z" fill="#588fff"/>
+      <path d="M944 180 L1450 237 V287 L947 186Z" fill="#827aff"/>
+      <path d="M946 184 L1450 277 V327 L949 190Z" fill="#ba73ff"/>
+      <path d="M948 188 L1450 317 V367 L951 194Z" fill="#eb7ff9"/>
+    </g>
+  </defs>
+  <rect width="1320" height="360" fill="url(#dark)"/>
+  <g fill="none" stroke-width="1">
+    <path d="M286 405 Q613 103 734 100 T1270 -260" stroke="#eb7ff9" opacity=".082"/>
+    <path d="M311 405 Q631 127 753 100 T1270 -260" stroke="#ba73ff" opacity=".082"/>
+    <path d="M336 405 Q649 151 772 100 T1270 -260" stroke="#827aff" opacity=".082"/>
+    <path d="M361 405 Q667 175 791 100 T1270 -260" stroke="#588fff" opacity=".082"/>
+    <path d="M386 405 Q685 199 810 100 T1270 -260" stroke="#55d9ff" opacity=".082"/>
+    <path d="M411 405 Q703 223 829 100 T1270 -260" stroke="#41e5b4" opacity=".082"/>
+    <path d="M436 405 Q721 247 848 100 T1270 -260" stroke="#afee77" opacity=".082"/>
+    <path d="M461 405 Q739 271 867 100 T1270 -260" stroke="#ffde73" opacity=".082"/>
+    <path d="M486 405 Q757 295 886 100 T1270 -260" stroke="#ffbe63" opacity=".082"/>
+    <path d="M511 405 Q775 319 905 100 T1270 -260" stroke="#ff7750" opacity=".082"/>
+    <path d="M536 405 Q793 343 924 100 T1270 -260" stroke="#fe556b" opacity=".082"/>
+  </g>
+  <g transform="translate(89 101) scale(2.31)" fill="#f3f9fa">
+      <path d="M10.48 .24H28.37C36.55 .24 41.07 3.21 41.03 10.66 41.01 20.82 32.74 27.25 18.91 27.31L17.58 22.27C27.14 22.19 31.97 18.67 31.98 11.64 32.01 8.55 30.08 6.81 26.96 6.81H17.78L8.28 45H.38Z"/>
+      <path d="M51.71 .24H69.53C77.78 .24 82.29 3.33 82.24 10.72 82.16 18.68 77.31 23.78 68.36 26.66L76.28 45H68.28L59.81 24.53 60.22 22.35C69.04 22.18 73.19 18.73 73.14 11.73 73.1 8.48 71.33 6.81 68.11 6.81H59.21L49.61 45H41.58Z"/>
+      <path d="M92.67 .24H100.45L90.38 45H82.57Z"/>
+      <path d="M120.03 .24H136.94L135.41 6.13H121.52C118.64 6.13 116.48 8.11 116.49 11.18 116.51 13.52 117.53 15.11 119.59 17.06L127.41 24.57C131.24 28.25 133.03 31.03 132.84 35.17 132.51 41.65 128.06 45 120.08 45H99.67L101.27 38.89H117.84C121.07 38.89 122.56 37.04 122.56 34.67 122.57 32.59 121.84 31.17 119.41 28.76L111.37 21.19C108.26 18.21 106.62 15.52 106.68 11.74 106.79 5.21 112.51 .24 120.03 .24Z"/>
+      <path d="M144.69 .24H155.73L159.43 33.62 175.93 .24H188.88042L179.41 45H171.56L178.37 12.02 160.48 45H153.46L149.56 12.64 142.23 45H134.78Z"/>
+
+  </g>
+  <text x="93" y="264" font-family="Arial, sans-serif" font-weight="500" font-size="22" fill="#c1d4df" letter-spacing="5.6">AI AGENT FOR ANDROID</text>
+  <ellipse cx="861" cy="286" rx="184" ry="16" opacity=".55" fill="#559bba" filter="url(#halo)"/>
+  <use href="#rays" filter="url(#halo)" opacity=".67"/>
+  <use href="#rays" filter="url(#bloom)" opacity=".76"/>
+  <g transform="translate(489 30) scale(2.4)" stroke-linejoin="round" stroke-width=".6">
+    <path d="M160 18L110 103 172 121Z" fill="url(#silver)" fill-opacity=".88" stroke="#d4fdff"/>
+    <path d="M160 18L214 94 172 121Z" fill="url(#side)" fill-opacity=".8" stroke="#dbf8ff"/>
+    <path d="M110 103L172 121 214 94Z" fill="url(#floor)" stroke="#bbd5e5"/>
+    <path d="M110 103L160 18 172 121" stroke="#f3ffff" opacity=".8" fill="none"/>
+    <path d="M122 98L158 31 168 114Z" stroke="#cdf0ff" opacity=".3" fill="none"/>
+    <path d="M160 18L172 121" stroke="white" stroke-width="1.05"/>
+  </g>
+  <path d="M552 247L938 170" stroke="url(#beam)" stroke-width="11" opacity=".66" filter="url(#bloom)"/>
+  <path d="M552 247L938 170" stroke="url(#beam)" stroke-width="1.5"/>
+  <ellipse cx="936" cy="168" rx="89" ry="48" fill="url(#pearl)" filter="url(#bloom)"/>
+  <ellipse cx="825" cy="194" rx="43" ry="13" fill="url(#pearl)" transform="rotate(-11 825 194)"/>
+</svg>

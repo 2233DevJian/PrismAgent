@@ -1,0 +1,13 @@
+Google Fonts (SIL Open Font License 1.1, licenses in this directory)
+
+Google Sans
+https://github.com/google/fonts/tree/main/ofl/googlesans
+Upstream git blob a5e76cc713206f1cfe9a7fc31cc1b6f035034d81. The Latin and punctuation subset retains the weight axis with optical size 18 and grade 0.
+
+Google Sans Code
+https://github.com/google/fonts/tree/main/ofl/googlesanscode
+Upstream git blob 4b63b009b1f32a2ad99b38790d1e8e87ae7d89df, repackaged as WOFF2 with the full character map.
+
+Noto Serif SC
+https://github.com/google/fonts/tree/main/ofl/notoserifsc
+Upstream git blob eab063faf229160a52d3760f5555150e4eb9e5bf. The original variable TTF is shared by native dialogs and the WebView. serif-ui.woff2 contains its Chinese glyphs used in the bundled UI, for faster initial rendering.

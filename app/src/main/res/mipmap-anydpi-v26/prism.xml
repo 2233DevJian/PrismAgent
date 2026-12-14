@@ -1,0 +1,7 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@drawable/launcher_spectrum" />
+    <foreground android:drawable="@drawable/launcher_glass" />
+    <monochrome>
+        <inset android:drawable="@drawable/ic_stat_prism" android:inset="23%" />
+    </monochrome>
+</adaptive-icon>

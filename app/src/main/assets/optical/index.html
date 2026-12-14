@@ -1,0 +1,223 @@
+<!doctype html><html lang="zh-CN" data-theme="light"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; frame-src 'none'; base-uri 'none'; form-action 'none'">
+<script>
+{
+  const params = new URLSearchParams(location.search), root = document.documentElement;
+  root.dataset.theme = params.get('theme') === 'dark' ? 'dark' : 'light';
+  const step = params.get('onboarding');
+  if (['intro','lit','appearance','providers','permissions'].includes(step)) root.dataset.setup = step;
+}
+</script>
+<link rel="stylesheet" href="intro.css"><link rel="stylesheet" href="onboarding.css">
+<title>Prism</title><link rel="icon" href="data:,"><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="optics.css"><link rel="stylesheet" href="workspace-settings.css"><link rel="stylesheet" href="permission-page.css"><link rel="stylesheet" href="data-support.css"><link rel="stylesheet" href="extensions.css"><link rel="stylesheet" href="provider-settings.css"></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="p04-word-ink" gradientUnits="userSpaceOnUse" x1="0" y1="26" x2="185" y2="18">
+      <stop offset="0" stop-color="#e53844"/><stop offset="0.21" stop-color="#eb7320"/>
+      <stop offset="0.32" stop-color="#c7a518"/><stop offset="0.44" stop-color="#54a84a"/>
+      <stop offset="0.59" stop-color="#119f96"/><stop offset="0.76" stop-color="#197fb8"/>
+      <stop offset="0.88" stop-color="#5459c1"/><stop offset="1" stop-color="#8549b8"/>
+    </linearGradient>
+    <linearGradient id="p04-sparkle-prism" x1="0%" y1="38%" x2="100%" y2="62%">
+      <stop offset="0%" stop-color="#e53844"/><stop offset="16%" stop-color="#eb7320"/>
+      <stop offset="32%" stop-color="#d9a71a"/><stop offset="48%" stop-color="#48ad58"/>
+      <stop offset="65%" stop-color="#119f96"/><stop offset="80%" stop-color="#1d80c2"/>
+      <stop offset="91%" stop-color="#5d5cc9"/><stop offset="100%" stop-color="#8b4ec2"/>
+    </linearGradient>
+    <radialGradient id="p04-glow"><stop stop-color="#78c9a4" stop-opacity=".314"/><stop offset="1" stop-color="#78c9a4" stop-opacity="0"/></radialGradient>
+    <linearGradient id="p04-left-face" gradientUnits="userSpaceOnUse" x1="142" y1="33" x2="163" y2="113"><stop offset="0" stop-color="#ffffff" stop-opacity="0.9373"/><stop offset="1" stop-color="#b2dccb" stop-opacity="0.8118"/></linearGradient>
+    <linearGradient id="p04-right-face" gradientUnits="userSpaceOnUse" x1="166" y1="24" x2="203" y2="108"><stop offset="0" stop-color="#ccebe4" stop-opacity="0.8314"/><stop offset="1" stop-color="#75a9b0" stop-opacity="0.8118"/></linearGradient>
+    <linearGradient id="p04-bottom-face" gradientUnits="userSpaceOnUse" x1="117" y1="104" x2="204" y2="98"><stop offset="0" stop-color="#d6f0e3" stop-opacity="0.7725"/><stop offset="1" stop-color="#a5cad3" stop-opacity="0.7333"/></linearGradient>
+    <linearGradient id="p04-incident-ink" x1="-119.735" y1="0" x2="-56.552" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#b4c3c5"/><stop offset="1" stop-color="#4a6671"/></linearGradient>
+    <linearGradient id="p04-light-decay" gradientUnits="userSpaceOnUse" x1="-1" y1="0" x2="81" y2="0">
+      <stop stop-color="white" stop-opacity=".96"/><stop offset=".34" stop-color="white"/>
+      <stop offset=".62" stop-color="white" stop-opacity=".92"/><stop offset=".80" stop-color="white" stop-opacity=".63"/>
+      <stop offset=".93" stop-color="white" stop-opacity=".22"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="p04-feather" maskUnits="userSpaceOnUse" x="-16" y="-57" width="121" height="108">
+      <rect x="-16" y="-57" width="121" height="108" fill="url(#p04-light-decay)"/>
+    </mask>
+    <filter id="p04-bloom" filterUnits="userSpaceOnUse" x="-20" y="-62" width="130" height="122" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="5.3"/></filter>
+    <filter id="p04-blend" filterUnits="userSpaceOnUse" x="-15" y="-52" width="115" height="105" color-interpolation-filters="sRGB"><feGaussianBlur stdDeviation="1.22"/></filter>
+    <g id="p04-spectrum">
+      <path fill="#ea5254" d="M0 0 79.5 -31.0 79.5 -28.0Z"/>
+      <path fill="#ee6650" d="M0 0 79.5 -28.4 79.5 -24.5Z"/>
+      <path fill="#f37c4b" d="M0 0 79.5 -25.0 79.5 -21.0Z"/>
+      <path fill="#f69047" d="M0 0 79.5 -21.4 79.5 -17.4Z"/>
+      <path fill="#f3a34a" d="M0 0 79.5 -17.8 79.5 -13.6Z"/>
+      <path fill="#efb74e" d="M0 0 79.5 -14.0 79.5 -9.8Z"/>
+      <path fill="#d2bc5c" d="M0 0 79.5 -10.2 79.5 -6.0Z"/>
+      <path fill="#a3c072" d="M0 0 79.5 -6.4 79.5 -2.2Z"/>
+      <path fill="#70c48a" d="M0 0 79.5 -2.6 79.5 1.8Z"/>
+      <path fill="#63c1a7" d="M0 0 79.5 1.4 79.5 5.6Z"/>
+      <path fill="#5dbbc4" d="M0 0 79.5 5.2 79.5 9.6Z"/>
+      <path fill="#5ab3dc" d="M0 0 79.5 9.2 79.5 13.4Z"/>
+      <path fill="#6399d7" d="M0 0 79.5 13.0 79.5 17.4Z"/>
+      <path fill="#6f77d0" d="M0 0 79.5 17.0 79.5 21.4Z"/>
+      <path fill="#8073d1" d="M0 0 79.5 21.0 79.5 26.0Z"/>
+      <path fill="#9f73d6" d="M0 0 79.5 25.5 79.5 31.0Z"/>
+    </g>
+
+    <symbol id="brand-wordmark" viewBox="-1 -1 191 47">
+      <path d="M10.48 .24H28.37C36.55 .24 41.07 3.21 41.03 10.66 41.01 20.82 32.74 27.25 18.91 27.31L17.58 22.27C27.14 22.19 31.97 18.67 31.98 11.64 32.01 8.55 30.08 6.81 26.96 6.81H17.78L8.28 45H.38Z"/>
+      <path d="M51.71 .24H69.53C77.78 .24 82.29 3.33 82.24 10.72 82.16 18.68 77.31 23.78 68.36 26.66L76.28 45H68.28L59.81 24.53 60.22 22.35C69.04 22.18 73.19 18.73 73.14 11.73 73.1 8.48 71.33 6.81 68.11 6.81H59.21L49.61 45H41.58Z"/>
+      <path d="M92.67 .24H100.45L90.38 45H82.57Z"/>
+      <path d="M120.03 .24H136.94L135.41 6.13H121.52C118.64 6.13 116.48 8.11 116.49 11.18 116.51 13.52 117.53 15.11 119.59 17.06L127.41 24.57C131.24 28.25 133.03 31.03 132.84 35.17 132.51 41.65 128.06 45 120.08 45H99.67L101.27 38.89H117.84C121.07 38.89 122.56 37.04 122.56 34.67 122.57 32.59 121.84 31.17 119.41 28.76L111.37 21.19C108.26 18.21 106.62 15.52 106.68 11.74 106.79 5.21 112.51 .24 120.03 .24Z"/>
+      <path d="M144.69 .24H155.73L159.43 33.62 175.93 .24H188.88042L179.41 45H171.56L178.37 12.02 160.48 45H153.46L149.56 12.64 142.23 45H134.78Z"/>
+    </symbol>
+
+    <symbol id="brand-color-lockup" viewBox="0 0 512 136">
+      <g transform="translate(-44.45 3.8) scale(0.9)">
+        <ellipse cx="166" cy="76" rx="86" ry="68" fill="url(#p04-glow)" opacity=".83"/>
+        <polygon points="160,18 110,103 172,121" fill="url(#p04-left-face)"/>
+        <polygon points="160,18 214,94 172,121" fill="url(#p04-right-face)"/>
+        <polygon points="110,103 214,94 172,121" fill="url(#p04-bottom-face)"/>
+        <path d="M160 18L110 103" stroke="#76a999" stroke-opacity=".8" stroke-width="1.1"/>
+        <path d="M160 18L214 94" stroke="#69a39e" stroke-opacity=".8" stroke-width="1.1"/>
+        <path d="M160 18L172 121" stroke="#ffffff" stroke-opacity=".93" stroke-width="1.8"/>
+        <path d="M110 103L172 121" stroke="#70a69e" stroke-opacity=".8" stroke-width="1"/>
+        <path d="M172 121L214 94" stroke="#679aa3" stroke-opacity=".8" stroke-width="1"/>
+      </g>
+      <g transform="translate(127.26 59) rotate(-9)">
+        <path d="M-119.735 0H-56.552" fill="none" stroke="url(#p04-incident-ink)" stroke-width="1.6" stroke-linecap="round"/>
+        <g mask="url(#p04-feather)">
+          <use href="#p04-spectrum" filter="url(#p04-bloom)" opacity=".85"/>
+          <use href="#p04-spectrum" filter="url(#p04-blend)" opacity=".95"/>
+        </g>
+        <ellipse cx=".65" cy="0" rx="2.5" ry="1.35" fill="#fff8dc" opacity=".92" filter="url(#p04-blend)"/>
+      </g>
+      <g fill="url(#p04-word-ink)" transform="translate(204 32.5) scale(1.585)">
+        <path d="M10.48 .24H28.37C36.55 .24 41.07 3.21 41.03 10.66 41.01 20.82 32.74 27.25 18.91 27.31L17.58 22.27C27.14 22.19 31.97 18.67 31.98 11.64 32.01 8.55 30.08 6.81 26.96 6.81H17.78L8.28 45H.38Z"/>
+        <path d="M51.71 .24H69.53C77.78 .24 82.29 3.33 82.24 10.72 82.16 18.68 77.31 23.78 68.36 26.66L76.28 45H68.28L59.81 24.53 60.22 22.35C69.04 22.18 73.19 18.73 73.14 11.73 73.1 8.48 71.33 6.81 68.11 6.81H59.21L49.61 45H41.58Z"/>
+        <path d="M92.67 .24H100.45L90.38 45H82.57Z"/>
+        <path d="M120.03 .24H136.94L135.41 6.13H121.52C118.64 6.13 116.48 8.11 116.49 11.18 116.51 13.52 117.53 15.11 119.59 17.06L127.41 24.57C131.24 28.25 133.03 31.03 132.84 35.17 132.51 41.65 128.06 45 120.08 45H99.67L101.27 38.89H117.84C121.07 38.89 122.56 37.04 122.56 34.67 122.57 32.59 121.84 31.17 119.41 28.76L111.37 21.19C108.26 18.21 106.62 15.52 106.68 11.74 106.79 5.21 112.51 .24 120.03 .24Z"/>
+        <path d="M144.69 .24H155.73L159.43 33.62 175.93 .24H188.88042L179.41 45H171.56L178.37 12.02 160.48 45H153.46L149.56 12.64 142.23 45H134.78Z"/>
+      </g>
+    </symbol>
+
+    <symbol id="brand-prism-mark" viewBox="0 0 212 136">
+      <g transform="translate(-44.45 3.8) scale(0.9)">
+        <ellipse cx="166" cy="76" rx="86" ry="68" fill="url(#p04-glow)" opacity=".83"/>
+        <polygon points="160,18 110,103 172,121" fill="url(#p04-left-face)"/>
+        <polygon points="160,18 214,94 172,121" fill="url(#p04-right-face)"/>
+        <polygon points="110,103 214,94 172,121" fill="url(#p04-bottom-face)"/>
+        <path d="M160 18L110 103" stroke="#76a999" stroke-opacity=".8" stroke-width="1.1"/>
+        <path d="M160 18L214 94" stroke="#69a39e" stroke-opacity=".8" stroke-width="1.1"/>
+        <path d="M160 18L172 121" stroke="#ffffff" stroke-opacity=".93" stroke-width="1.8"/>
+        <path d="M110 103L172 121" stroke="#70a69e" stroke-opacity=".8" stroke-width="1"/>
+        <path d="M172 121L214 94" stroke="#679aa3" stroke-opacity=".8" stroke-width="1"/>
+      </g>
+      <g transform="translate(127.26 59) rotate(-9)">
+        <path d="M-119.735 0H-56.552" fill="none" stroke="url(#p04-incident-ink)" stroke-width="1.6" stroke-linecap="round"/>
+        <g mask="url(#p04-feather)">
+          <use href="#p04-spectrum" filter="url(#p04-bloom)" opacity=".85"/>
+          <use href="#p04-spectrum" filter="url(#p04-blend)" opacity=".95"/>
+        </g>
+        <ellipse cx=".65" cy="0" rx="2.5" ry="1.35" fill="#fff8dc" opacity=".92" filter="url(#p04-blend)"/>
+      </g>
+    </symbol>
+    <symbol id="ui-attachment" viewBox="0 0 24 24"><path d="m20 11-8.5 8.5a5.6 5.6 0 0 1-8-8L12 3a3.8 3.8 0 1 1 5.4 5.4L9.2 16.6a1.9 1.9 0 0 1-2.7-2.7l7.8-7.8"/></symbol>
+    <symbol id="ui-temporary" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6" stroke-dasharray="3 3"/></symbol>
+    <symbol id="ui-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="ui-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="ui-external" viewBox="0 0 24 24"><path d="M7 17 18 6M8 6h10v10"/></symbol>
+    <symbol id="provider-custom" viewBox="0 0 24 24">
+      <path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="m7.5 7-5 5 5 5m9-10 5 5-5 5m-3.1-12-2.8 14"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main class="phone-screen" id="phone"><header class="topbar">
+          <button class="brand-btn" onclick="openDrawer('history')" aria-label="打开任务记录与控制中心">
+            <svg class="menu-bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path d="M3.5 6h17M3.5 12h17M3.5 18h17"/></svg>
+            <svg class="wordmark-daily wm-light" viewBox="-1 -1 191 47" fill="#141c1d" aria-label="PRISM"><use href="#brand-wordmark"/></svg>
+            <svg class="wordmark-daily wm-dark" viewBox="-1 -1 191 47" fill="#f1f7f6" aria-label="PRISM"><use href="#brand-wordmark"/></svg>
+          </button>
+
+          <span class="topbar-spacer"></span>
+
+          <div class="topbar-actions">
+            <span class="local-pill" id="local-pill" role="status" aria-live="polite" aria-label="本机 · 待准备">
+              <span class="green-dot" aria-hidden="true"></span>
+              <span>本机</span>
+            </span>
+
+            <button class="top-tool-btn" id="temp-chat-btn" onclick="toggleTempChat()" title="临时聊天（不计入历史会话）" aria-label="切换临时聊天" aria-pressed="false">
+              <svg viewBox="0 0 24 24">
+                <path d="M6.8 18.6L3.6 20l1.1-3.3A7.8 7.8 0 1 1 19.8 12a7.8 7.8 0 0 1-13 6.6z" stroke-dasharray="3.2 2.4"/>
+                <path d="M12 8.2l.85 2.45 2.45.85-2.45.85L12 14.8l-.85-2.45-2.45-.85 2.45-.85z"/>
+              </svg>
+            </button>
+
+            <button class="top-tool-btn" onclick="goHomeNew()" title="开启新对话" aria-label="开启新对话">
+              <svg viewBox="0 0 24 24">
+                <path d="M12 4.5H7.2A2.7 2.7 0 0 0 4.5 7.2v9.6a2.7 2.7 0 0 0 2.7 2.7h9.6a2.7 2.7 0 0 0 2.7-2.7V12"/>
+                <path d="M18.4 4.2a1.9 1.9 0 0 1 2.7 2.7l-7.4 7.4-3.4.8.8-3.4 7.3-7.5z"/>
+              </svg>
+            </button>
+          </div>
+        </header>
+
+        <!-- 主视图画布 -->
+        <section class="viewport" id="viewport"></section>
+
+        <!-- 底部光学指令坞 -->
+        <footer class="dock-wrap" id="dock-wrap">
+          <!-- 云端模型选择 + Codex 分段推理条浮层 -->
+          <div class="model-popover" id="model-popover" hidden role="dialog" aria-label="选择云端模型与推理深度"></div>
+          <!-- 叠层性能遥测浮层（白底/暗底随主题，按列展示，点空白自动关闭） -->
+          <div class="telemetry-popover" id="telemetry-popover" hidden role="dialog" aria-label="实时性能指标">
+            <div class="tm-row"><span class="tm-key">输出速度（平均）</span><span class="tm-val tnum">—</span></div>
+            <div class="tm-row"><span class="tm-key">首字延迟（TTFT）</span><span class="tm-val tnum">—</span></div>
+            <div class="tm-row"><span class="tm-key">上下文窗口</span><span class="tm-val tnum">—</span></div>
+            <div id="context-meter" role="progressbar" aria-valuemin="0" aria-valuemax="100" hidden><i></i></div>
+          </div>
+
+          <div class="dock-shell" id="dock-shell">
+            <div class="dock-chips" id="dock-chips" hidden></div>
+            <div class="dock-input-row">
+              <button class="dock-optimize-btn" id="optimize-btn" onclick="optimizePrompt()" title="优化提示词" aria-label="优化提示词">
+                <svg class="sparkle-ico" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M11 2.2L13.1 8.8L19.8 11L13.1 13.2L11 19.8L8.9 13.2L2.2 11L8.9 8.8L11 2.2Z"/>
+                  <path d="M19 3L19.8 5.4L22.2 6.2L19.8 7L19 9.4L18.2 7L15.8 6.2L18.2 5.4L19 3Z"/>
+                </svg>
+              </button>
+              <textarea class="dock-input" id="prompt-input" rows="1" placeholder="向 Prism 下达任务…"></textarea>
+            </div>
+            <div class="dock-bar">
+              <button class="dock-icon-btn" onclick="openAttachSheet()" title="导入附件" aria-label="导入附件">
+                <svg viewBox="0 0 24 24"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg>
+              </button>
+
+              <button class="dock-model-btn" id="dock-model-btn" onclick="toggleModelPopover(event)" aria-expanded="false" aria-haspopup="dialog" title="切换云端模型与推理深度">
+                <span class="green-dot" id="cloud-dot" style="width:6.5px;height:6.5px;box-shadow:none"></span>
+                <span class="m-name" id="dock-model-label">GPT 6.2 Sol</span>
+                <span class="dock-depth-shard" id="dock-depth-chip" aria-hidden="true"></span>
+              </button>
+
+              <div class="dock-right-group">
+                <!-- 叠层小图标：点一下弹出性能浮层，点空白处自动关闭 -->
+                <button class="dock-icon-btn" id="telemetry-btn" onclick="toggleTelemetry(event)" title="查看 Token 速度、首字延迟与上下文窗口" aria-label="切换性能指标" aria-expanded="false" aria-controls="telemetry-popover">
+                  <svg viewBox="0 0 24 24">
+                    <path d="M12 3L3 7.5 12 12l9-4.5L12 3z"/>
+                    <path d="M3 12l9 4.5 9-4.5"/>
+                    <path d="M3 16.5L12 21l9-4.5"/>
+                  </svg>
+                </button>
+
+                <!-- 使用官方订阅套餐时自动显示：外环周额度 + 内侧可选5小时额度环 -->
+                <button class="quota-ring-btn" id="dock-quota-ring" hidden onclick="toggleQuotaPopover(event)" title="查看当前订阅套餐用量" aria-label="当前订阅套餐用量"></button>
+
+                <button class="send-btn" id="send-btn" onclick="handleSendOrStop()" aria-label="发送或停止" disabled>
+                  <svg id="send-icon" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </footer>
+
+        <section id="pip-surface" class="pip-window"><div class="pip-head"><svg height="13" viewBox="-1 -1 191 47" fill="#fff"><use href="#brand-wordmark"/></svg><span class="verify-chip" id="pip-phase"></span></div><div class="pip-step" id="pip-step"></div><div class="pip-foot"><span class="pip-time" id="pip-time"></span></div></section>
+        <section id="onboarding" aria-label="快速设置" hidden></section>
+        <div id="overlay-root"></div><div id="toast" class="toast" role="status" aria-live="polite" hidden></div></main>
+<script src="motion.js"></script><script src="views.js"></script><script src="vendor/markdown-it-15.0.3.min.js"></script><script src="reply.js"></script><script src="extensions.js"></script><script src="workspace-settings.js"></script><script src="provider-settings.js"></script><script src="app.js"></script><script src="intro.js"></script><script src="onboarding.js"></script></body></html>

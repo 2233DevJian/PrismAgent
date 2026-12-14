@@ -1,0 +1,11 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- SystemUI tints the alpha mask. Leave the outside fully transparent. -->
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.56"
+        android:pathData="M11.25,2.6 Q12,1.23 12.75,2.6 L21.84,19.37 Q22.72,21 20.82,21 H3.18 Q1.28,21 2.16,19.37 Z" />
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M12,1.915 L12,14.3 L2,20.5 Q1.78,20.07 2.16,19.37 L11.25,2.6 Q11.625,1.915 12,1.915 Z" />
+    <path android:fillColor="#FFFFFF" android:fillAlpha="0.54"
+        android:pathData="M12,1.915 Q12.375,1.915 12.75,2.6 L21.84,19.37 Q22.22,20.07 22,20.5 L12,14.3 Z" />
+</vector>

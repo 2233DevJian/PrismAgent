@@ -1,0 +1,25 @@
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  src: url(fonts/google-sans.ttf) format('truetype');
+}
+@font-face {
+  font-family: 'Google Sans Code';
+  font-style: normal;
+  font-weight: 300 800;
+  src: url(fonts/mono.woff2) format('woff2');
+}
+/* Fixed labels use the small subset. Messages and filenames can use the full face. */
+@font-face {
+  font-family: 'Noto Serif SC UI';
+  font-style: normal;
+  font-weight: 200 900;
+  src: url(fonts/serif-ui.woff2) format('woff2');
+}
+@font-face {
+  font-family: 'Noto Serif SC';
+  font-style: normal;
+  font-weight: 200 900;
+  src: url(fonts/noto-serif-sc.ttf) format('truetype');
+}
